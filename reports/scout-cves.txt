@@ -1,0 +1,4 @@
+Relatório pendente de execução: a imagem pública do Docker Hub e suas credenciais não foram fornecidas nesta sessão.
+
+Comando a executar após o push:
+docker scout cves --format sarif --output reports/scout-cves.txt ${DOCKERHUB_REPO}:1.0.0
