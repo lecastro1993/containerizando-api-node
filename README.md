@@ -8,23 +8,23 @@ As migrações são executadas automaticamente antes do processo da API em ambos
 
 ## Imagem no Docker Hub
 
-Substitua `seu-usuario/flags-api` pelo repositório público criado no Docker Hub e mantenha o mesmo valor em `DOCKERHUB_REPO` no `.env`:
+A imagem publicada está no repositório público `lecastro1993/flags-api`. Mantenha o mesmo valor em `DOCKERHUB_REPO` no `.env`:
 
 ```bash
-export DOCKERHUB_REPO=seu-usuario/flags-api
+export DOCKERHUB_REPO=lecastro1993/flags-api
 docker pull "$DOCKERHUB_REPO:1.0.0"
 ```
 
-Repositório: https://hub.docker.com/r/seu-usuario/flags-api
+Repositório: https://hub.docker.com/r/lecastro1993/flags-api
 
-O digest do manifest deve ser registrado após o push:
+O digest do manifest publicado é `sha256:49da3a5673041c9bdece6f28c3ba27ff77206459bc3618a23da5ad3bea07f88a` (as tags `1.0.0` e `latest` apontam para o mesmo manifest):
 
 ```bash
 docker buildx imagetools inspect "$DOCKERHUB_REPO:1.0.0"
 docker buildx imagetools inspect "$DOCKERHUB_REPO:latest"
 ```
 
-As tags `1.0.0` e `latest` devem exibir o mesmo digest. O tamanho esperado da produção é menor que o da imagem `dev`, pois não contém TypeScript, `tsx` nem devDependencies:
+Após o pull amd64, a imagem de produção tem `175 MB`, contra `205 MB` da imagem dev — redução de `30 MB` (14,6%). A produção é menor porque não contém TypeScript, `tsx`, npm nem devDependencies:
 
 ```bash
 docker image ls "$DOCKERHUB_REPO" --format 'table {{.Repository}}\t{{.Tag}}\t{{.Size}}'
@@ -32,7 +32,7 @@ docker image ls "$DOCKERHUB_REPO" --format 'table {{.Repository}}\t{{.Tag}}\t{{.
 
 ## Decisões técnicas
 
-A produção usa `node:22.14.0-alpine3.21`: é uma base pequena, compatível com Node 22 exigido pelo projeto e contém o runtime necessário. Uma alternativa seria `node:22.14.0-bookworm-slim`, que tende a oferecer maior compatibilidade com módulos nativos e ferramentas Debian, mas acrescenta tamanho e pacotes ao sistema. Como esta aplicação usa dependências compatíveis com Alpine, a base Alpine reduz a superfície e fica confortavelmente abaixo do limite de 350 MB.
+A produção usa `node:22.23.0-alpine`: é uma base pequena, compatível com Node 22 exigido pelo projeto e contém o runtime necessário. Uma alternativa seria `node:22.23.0-bookworm-slim`, que tende a oferecer maior compatibilidade com módulos nativos e ferramentas Debian, mas acrescenta tamanho e pacotes ao sistema. Como esta aplicação usa dependências compatíveis com Alpine, a base Alpine reduz a superfície e fica confortavelmente abaixo do limite de 350 MB.
 
 O Dockerfile copia `package.json` e `package-lock.json` antes do código e usa `RUN --mount=type=cache,target=/home/node/.npm,sharing=locked` em todos os `npm ci`. Assim, mudanças em `src/` reutilizam a camada de dependências. O estágio `build` compila o TypeScript; `production` instala apenas dependências de runtime e copia somente `dist/`.
 
@@ -112,7 +112,7 @@ docker scout cves "$DOCKERHUB_REPO:1.0.0" | tee reports/scout-cves.txt
 docker scout cves --only-severity critical --only-fixed "$DOCKERHUB_REPO:1.0.0"
 ```
 
-O arquivo `reports/scout-cves.txt` desta cópia registra que a execução depende da imagem e conta do Docker Hub do entregador. Após o push, substitua-o pela saída completa do primeiro comando. O critério de aceite exige zero CRITICAL com correção disponível; eventuais HIGH e CRITICAL sem correção devem ser anotadas aqui com versão afetada, correção disponível ou inexistente e plano de atualização da base.
+O arquivo `reports/scout-cves.txt` registra a execução contra a imagem publicada. O critério de aceite exige zero CRITICAL com correção disponível; eventuais HIGH e CRITICAL sem correção estão anotadas no próprio relatório com versão afetada, correção disponível ou inexistente e plano de atualização da base.
 
 ## Validação
 

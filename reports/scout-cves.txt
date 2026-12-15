@@ -1,4 +1,393 @@
-Relatório pendente de execução: a imagem pública do Docker Hub e suas credenciais não foram fornecidas nesta sessão.
 
-Comando a executar após o push:
-docker scout cves --format sarif --output reports/scout-cves.txt ${DOCKERHUB_REPO}:1.0.0
+
+## Overview
+
+                   │                        Analyzed Image
+───────────────────┼──────────────────────────────────────────────────────────────
+ Target            │  lecastro1993/flags-api:1.0.0
+   digest          │  ab5f5fed3233
+   platform        │ linux/amd64
+   provenance      │ https://github.com/lecastro1993/containerizando-api-node.git
+                   │  https://github.com/lecastro1993/containerizando-api-node/blob/357b0b7143d244d17a06b439246f3004fc883b7a
+   vulnerabilities │    0C    20H    24M     6L
+   size            │ 63 MB
+   packages        │ 104
+
+
+## Packages and Vulnerabilities
+
+   0C    15H    24M     6L  node 22.23.0
+pkg:generic/node@22.23.0
+
+    ✗ HIGH CVE-2026-58043 — Docker
+      Advisory: BSA-2026-58043
+      https://scout.docker.com/v/CVE-2026-58043?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.23.2
+      Affected range : >=22.0.0
+                     : <22.23.2
+      Fixed version  : 22.23.2
+
+    ✗ HIGH CVE-2026-123863 — Docker
+      Advisory: BSA-2026-123863
+      https://scout.docker.com/v/CVE-2026-123863?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.23.5
+      Affected range : >=22.0.0
+                     : <22.23.5
+      Fixed version  : 22.23.5
+
+    ✗ HIGH CVE-2026-123872 — Docker
+      Advisory: BSA-2026-123872
+      https://scout.docker.com/v/CVE-2026-123872?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.23.5
+      Affected range : >=22.0.0
+                     : <22.23.5
+      Fixed version  : 22.23.5
+
+    ✗ HIGH CVE-2026-123864 — Docker
+      Advisory: BSA-2026-123864
+      https://scout.docker.com/v/CVE-2026-123864?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.23.5
+      Affected range : >=22.0.0
+                     : <22.23.5
+      Fixed version  : 22.23.5
+
+    ✗ HIGH CVE-2026-56848 — Docker
+      Advisory: BSA-2026-56848
+      https://scout.docker.com/v/CVE-2026-56848?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.23.2
+      Affected range : >=22.0.0
+                     : <22.23.2
+      Fixed version  : 22.23.2
+
+    ✗ HIGH CVE-2026-56846 — Docker
+      Advisory: BSA-2026-56846
+      https://scout.docker.com/v/CVE-2026-56846?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.23.2
+      Affected range : >=22.0.0
+                     : <22.23.2
+      Fixed version  : 22.23.2
+
+    ✗ HIGH CVE-2026-143948 — Docker
+      Advisory: BSA-2026-143948
+      https://scout.docker.com/v/CVE-2026-143948?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.24.0
+      Affected range : >=22.0.0
+                     : <22.24.0
+      Fixed version  : 22.24.0
+
+    ✗ HIGH CVE-2026-143942 — Docker
+      Advisory: BSA-2026-143942
+      https://scout.docker.com/v/CVE-2026-143942?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.24.0
+      Affected range : >=22.0.0
+                     : <22.24.0
+      Fixed version  : 22.24.0
+
+    ✗ HIGH CVE-2026-143941 — Docker
+      Advisory: BSA-2026-143941
+      https://scout.docker.com/v/CVE-2026-143941?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.24.0
+      Affected range : >=22.0.0
+                     : <22.24.0
+      Fixed version  : 22.24.0
+
+    ✗ HIGH CVE-2026-123874 — Docker
+      Advisory: BSA-2026-123874
+      https://scout.docker.com/v/CVE-2026-123874?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.23.5
+      Affected range : >=22.0.0
+                     : <22.23.5
+      Fixed version  : 22.23.5
+
+    ✗ HIGH CVE-2026-123866 — Docker
+      Advisory: BSA-2026-123866
+      https://scout.docker.com/v/CVE-2026-123866?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.23.5
+      Affected range : >=22.0.0
+                     : <22.23.5
+      Fixed version  : 22.23.5
+
+    ✗ HIGH CVE-2026-123865 — Docker
+      Advisory: BSA-2026-123865
+      https://scout.docker.com/v/CVE-2026-123865?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.23.5
+      Affected range : >=22.0.0
+                     : <22.23.5
+      Fixed version  : 22.23.5
+
+    ✗ HIGH CVE-2026-143943 — Docker
+      Advisory: BSA-2026-143943
+      https://scout.docker.com/v/CVE-2026-143943?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.24.0
+      Affected range : >=22.0.0
+                     : <22.24.0
+      Fixed version  : 22.24.0
+
+    ✗ HIGH CVE-2026-106069 — Docker
+      Advisory: BSA-2026-106069
+      https://scout.docker.com/v/CVE-2026-106069?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.23.4
+      Affected range : >=22.0.0
+                     : <22.23.4
+      Fixed version  : 22.23.4
+
+    ✗ HIGH CVE-2026-105482 — Docker
+      Advisory: BSA-2026-105482
+      https://scout.docker.com/v/CVE-2026-105482?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.23.4
+      Affected range : >=22.0.0
+                     : <22.23.4
+      Fixed version  : 22.23.4
+
+    ✗ MEDIUM CVE-2026-144276 — Docker
+      Advisory: BSA-2026-144276
+      https://scout.docker.com/v/CVE-2026-144276?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.24.0
+      Affected range : >=22.0.0
+                     : <22.24.0
+      Fixed version  : 22.24.0
+
+    ✗ MEDIUM CVE-2026-143947 — Docker
+      Advisory: BSA-2026-143947
+      https://scout.docker.com/v/CVE-2026-143947?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.24.0
+      Affected range : >=22.0.0
+                     : <22.24.0
+      Fixed version  : 22.24.0
+
+    ✗ MEDIUM CVE-2026-143940 — Docker
+      Advisory: BSA-2026-143940
+      https://scout.docker.com/v/CVE-2026-143940?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.24.0
+      Affected range : >=22.0.0
+                     : <22.24.0
+      Fixed version  : 22.24.0
+
+    ✗ MEDIUM CVE-2026-143938 — Docker
+      Advisory: BSA-2026-143938
+      https://scout.docker.com/v/CVE-2026-143938?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.24.0
+      Affected range : >=22.0.0
+                     : <22.24.0
+      Fixed version  : 22.24.0
+
+    ✗ MEDIUM CVE-2026-143937 — Docker
+      Advisory: BSA-2026-143937
+      https://scout.docker.com/v/CVE-2026-143937?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.24.0
+      Affected range : >=22.0.0
+                     : <22.24.0
+      Fixed version  : 22.24.0
+
+    ✗ MEDIUM CVE-2026-123877 — Docker
+      Advisory: BSA-2026-123877
+      https://scout.docker.com/v/CVE-2026-123877?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.23.5
+      Affected range : >=22.0.0
+                     : <22.23.5
+      Fixed version  : 22.23.5
+
+    ✗ MEDIUM CVE-2026-106072 — Docker
+      Advisory: BSA-2026-106072
+      https://scout.docker.com/v/CVE-2026-106072?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.23.4
+      Affected range : >=22.0.0
+                     : <22.23.4
+      Fixed version  : 22.23.4
+
+    ✗ MEDIUM CVE-2026-105481 — Docker
+      Advisory: BSA-2026-105481
+      https://scout.docker.com/v/CVE-2026-105481?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.23.4
+      Affected range : >=22.0.0
+                     : <22.23.4
+      Fixed version  : 22.23.4
+
+    ✗ MEDIUM CVE-2026-58040 — Docker
+      Advisory: BSA-2026-58040
+      https://scout.docker.com/v/CVE-2026-58040?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.23.2
+      Affected range : >=22.0.0
+                     : <22.23.2
+      Fixed version  : 22.23.2
+
+    ✗ MEDIUM CVE-2026-144277 — Docker
+      Advisory: BSA-2026-144277
+      https://scout.docker.com/v/CVE-2026-144277?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.24.0
+      Affected range : >=22.0.0
+                     : <22.24.0
+      Fixed version  : 22.24.0
+
+    ✗ MEDIUM CVE-2026-58045 — Docker
+      Advisory: BSA-2026-58045
+      https://scout.docker.com/v/CVE-2026-58045?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.23.2
+      Affected range : >=22.0.0
+                     : <22.23.2
+      Fixed version  : 22.23.2
+
+    ✗ MEDIUM CVE-2026-144275 — Docker
+      Advisory: BSA-2026-144275
+      https://scout.docker.com/v/CVE-2026-144275?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.24.0
+      Affected range : >=22.0.0
+                     : <22.24.0
+      Fixed version  : 22.24.0
+
+    ✗ MEDIUM CVE-2026-123871 — Docker
+      Advisory: BSA-2026-123871
+      https://scout.docker.com/v/CVE-2026-123871?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.23.5
+      Affected range : >=22.0.0
+                     : <22.23.5
+      Fixed version  : 22.23.5
+
+    ✗ MEDIUM CVE-2026-56847 — Docker
+      Advisory: BSA-2026-56847
+      https://scout.docker.com/v/CVE-2026-56847?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.23.2
+      Affected range : >=22.0.0
+                     : <22.23.2
+      Fixed version  : 22.23.2
+
+    ✗ MEDIUM CVE-2026-58042 — Docker
+      Advisory: BSA-2026-58042
+      https://scout.docker.com/v/CVE-2026-58042?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.23.2
+      Affected range : >=22.0.0
+                     : <22.23.2
+      Fixed version  : 22.23.2
+
+    ✗ MEDIUM CVE-2026-144283 — Docker
+      Advisory: BSA-2026-144283
+      https://scout.docker.com/v/CVE-2026-144283?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.24.0
+      Affected range : >=22.0.0
+                     : <22.24.0
+      Fixed version  : 22.24.0
+
+    ✗ MEDIUM CVE-2026-143936 — Docker
+      Advisory: BSA-2026-143936
+      https://scout.docker.com/v/CVE-2026-143936?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.24.0
+      Affected range : >=22.0.0
+                     : <22.24.0
+      Fixed version  : 22.24.0
+
+    ✗ MEDIUM CVE-2026-143884 — Docker
+      Advisory: BSA-2026-143884
+      https://scout.docker.com/v/CVE-2026-143884?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.24.0
+      Affected range : >=22.0.0
+                     : <22.24.0
+      Fixed version  : 22.24.0
+
+    ✗ MEDIUM CVE-2026-123875 — Docker
+      Advisory: BSA-2026-123875
+      https://scout.docker.com/v/CVE-2026-123875?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.23.5
+      Affected range : >=22.0.0
+                     : <22.23.5
+      Fixed version  : 22.23.5
+
+    ✗ MEDIUM CVE-2026-123868 — Docker
+      Advisory: BSA-2026-123868
+      https://scout.docker.com/v/CVE-2026-123868?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.23.5
+      Affected range : >=22.0.0
+                     : <22.23.5
+      Fixed version  : 22.23.5
+
+    ✗ MEDIUM CVE-2026-123828 — Docker
+      Advisory: BSA-2026-123828
+      https://scout.docker.com/v/CVE-2026-123828?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.23.5
+      Affected range : >=22.0.0
+                     : <22.23.5
+      Fixed version  : 22.23.5
+
+    ✗ MEDIUM CVE-2026-106074 — Docker
+      Advisory: BSA-2026-106074
+      https://scout.docker.com/v/CVE-2026-106074?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.23.4
+      Affected range : >=22.0.0
+                     : <22.23.4
+      Fixed version  : 22.23.4
+
+    ✗ MEDIUM CVE-2026-56850 — Docker
+      Advisory: BSA-2026-56850
+      https://scout.docker.com/v/CVE-2026-56850?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.23.2
+      Affected range : >=22.0.0
+                     : <22.23.2
+      Fixed version  : 22.23.2
+
+    ✗ MEDIUM CVE-2026-123867 — Docker
+      Advisory: BSA-2026-123867
+      https://scout.docker.com/v/CVE-2026-123867?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.23.5
+      Affected range : >=22.0.0
+                     : <22.23.5
+      Fixed version  : 22.23.5
+
+    ✗ LOW CVE-2026-58044 — Docker
+      Advisory: BSA-2026-58044
+      https://scout.docker.com/v/CVE-2026-58044?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.23.2
+      Affected range : >=22.0.0
+                     : <22.23.2
+      Fixed version  : 22.23.2
+
+    ✗ LOW CVE-2026-58039 — Docker
+      Advisory: BSA-2026-58039
+      https://scout.docker.com/v/CVE-2026-58039?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.23.2
+      Affected range : >=22.0.0
+                     : <22.23.2
+      Fixed version  : 22.23.2
+
+    ✗ LOW CVE-2026-123873 — Docker
+      Advisory: BSA-2026-123873
+      https://scout.docker.com/v/CVE-2026-123873?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.23.5
+      Affected range : >=22.0.0
+                     : <22.23.5
+      Fixed version  : 22.23.5
+
+    ✗ LOW CVE-2026-106073 — Docker
+      Advisory: BSA-2026-106073
+      https://scout.docker.com/v/CVE-2026-106073?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.23.4
+      Affected range : >=22.0.0
+                     : <22.23.4
+      Fixed version  : 22.23.4
+
+    ✗ LOW CVE-2026-123862 — Docker
+      Advisory: BSA-2026-123862
+      https://scout.docker.com/v/CVE-2026-123862?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.23.5
+      Affected range : >=22.0.0
+                     : <22.23.5
+      Fixed version  : 22.23.5
+
+    ✗ LOW CVE-2026-123829 — Docker
+      Advisory: BSA-2026-123829
+      https://scout.docker.com/v/CVE-2026-123829?s=docker&n=node&t=generic&vr=%3E%3D22.0.0%2C%3C22.23.5
+      Affected range : >=22.0.0
+                     : <22.23.5
+      Fixed version  : 22.23.5
+
+
+   0C     1H     0M     0L  musl 1.2.6-r3
+pkg:apk/alpine/musl@1.2.6-r3?arch=x86_64&distro=alpine-3.24.4
+
+    ✗ HIGH CVE-2026-107891 — Alpine
+      Advisory: CVE-2026-107891
+      https://scout.docker.com/v/CVE-2026-107891?s=alpine&n=musl&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C1.2.6-r6
+      Affected range : <1.2.6-r6
+      Fixed version  : 1.2.6-r6
+
+
+   0C     1H     0M     0L  musl-utils 1.2.6-r3
+pkg:apk/alpine/musl-utils@1.2.6-r3?arch=x86_64&distro=alpine-3.24.4&upstream=musl
+
+    ✗ HIGH CVE-2026-107891 — Alpine
+      Advisory: CVE-2026-107891
+      https://scout.docker.com/v/CVE-2026-107891?s=alpine&n=musl&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C1.2.6-r6
+      Affected range : <1.2.6-r6
+      Fixed version  : 1.2.6-r6
+
+
+   0C     1H     0M     0L  ssl_client 1.37.0-r32
+pkg:apk/alpine/ssl_client@1.37.0-r32?arch=x86_64&distro=alpine-3.24.4&upstream=busybox
+
+    ✗ HIGH CVE-2026-140044 — Alpine
+      Advisory: CVE-2026-140044
+      https://scout.docker.com/v/CVE-2026-140044?s=alpine&n=busybox&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C1.38.0-r9
+      Affected range : <1.38.0-r9
+      Fixed version  : 1.38.0-r9
+
+
+   0C     1H     0M     0L  busybox 1.37.0-r32
+pkg:apk/alpine/busybox@1.37.0-r32?arch=x86_64&distro=alpine-3.24.4
+
+    ✗ HIGH CVE-2026-140044 — Alpine
+      Advisory: CVE-2026-140044
+      https://scout.docker.com/v/CVE-2026-140044?s=alpine&n=busybox&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C1.38.0-r9
+      Affected range : <1.38.0-r9
+      Fixed version  : 1.38.0-r9
+
+
+   0C     1H     0M     0L  busybox-binsh 1.37.0-r32
+pkg:apk/alpine/busybox-binsh@1.37.0-r32?arch=x86_64&distro=alpine-3.24.4&upstream=busybox
+
+    ✗ HIGH CVE-2026-140044 — Alpine
+      Advisory: CVE-2026-140044
+      https://scout.docker.com/v/CVE-2026-140044?s=alpine&n=busybox&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C1.38.0-r9
+      Affected range : <1.38.0-r9
+      Fixed version  : 1.38.0-r9
+
+
+
+50 vulnerabilities found in 6 packages
+  CRITICAL  0
+  HIGH      20
+  MEDIUM    24
+  LOW       6

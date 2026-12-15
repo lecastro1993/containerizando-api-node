@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1.7
 
-FROM node:22.14.0-alpine3.21 AS dev
+FROM node:22.23.0-alpine AS dev
 
 WORKDIR /app
 ENV NODE_ENV=development
@@ -20,7 +20,7 @@ FROM dev AS build
 
 RUN npm run build
 
-FROM node:22.14.0-alpine3.21 AS production
+FROM node:22.23.0-alpine AS production
 
 ARG VERSION=1.0.0
 LABEL org.opencontainers.image.title="flags-api" \
@@ -30,12 +30,15 @@ LABEL org.opencontainers.image.title="flags-api" \
 
 WORKDIR /app
 ENV NODE_ENV=production
-RUN chown node:node /app
-USER node
+RUN apk upgrade --no-cache && chown node:node /app
+USER root
 
 COPY --chown=node:node package.json package-lock.json ./
 RUN --mount=type=cache,target=/home/node/.npm,uid=1000,gid=1000,sharing=locked \
-    npm ci --omit=dev && npm cache clean --force
+    npm ci --omit=dev && npm cache clean --force && \
+    rm -rf /usr/local/lib/node_modules/npm /usr/local/bin/npm /usr/local/bin/npx
+
+USER node
 
 COPY --from=build --chown=node:node /app/dist ./dist
 
