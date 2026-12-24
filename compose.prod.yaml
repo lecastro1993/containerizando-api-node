@@ -22,7 +22,7 @@ services:
           memory: 512M
 
   app:
-    image: "${DOCKERHUB_REPO:-lecastro1993/flags-api}:1.0.0"
+    image: "lecastro1993/flags-api:1.0.0"
     env_file: .env
     restart: unless-stopped
     cpus: 0.50
